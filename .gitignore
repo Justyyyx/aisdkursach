@@ -1,0 +1,6 @@
+main
+main.exe
+unit_tests
+unit_tests.exe
+*.o
+*.out
